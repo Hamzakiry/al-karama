@@ -1,0 +1,70 @@
+{
+  "logo.jpg": {
+    "source": "https://ecolealkarama.42web.io/logo.jpg",
+    "sha256": "463207eb86f5e549f76d3777118c62c949d52e8e422130100e8df88d124f882c"
+  },
+  "img/images.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/images.jpg",
+    "sha256": "9dbd27921571abfeb5455c72f70766adfa62350d8b0e922c7247587fe99f7aba"
+  },
+  "img/acceuil1.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/acceuil1.jpg",
+    "sha256": "30a8e35b24cce6a17d27eee7f8bc02554e86ef71bc057c2069a7aa8602ee9840"
+  },
+  "img/about-2.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/about-2.jpg",
+    "sha256": "d9942090b59676133fc112b93864ad0c01ce6e66fa4664aca64ace2b01ee2f24"
+  },
+  "img/image.png": {
+    "source": "https://ecolealkarama.42web.io/img/image.png",
+    "sha256": "db0c876c5c201418f0d7ffc59f57c2a90596357117555fab0d68b00134970313"
+  },
+  "img/portfolio-1.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-1.jpg",
+    "sha256": "f5fbc5362bbe16c7d60e77c6efc76e3f054bc614cdb89c8de706c781dfb45c80"
+  },
+  "img/portfolio-2.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-2.jpg",
+    "sha256": "0a92537ab54e66a9b77cb56a91c8c55b8ba269969731df04acb777ad95903292"
+  },
+  "img/portfolio-3.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-3.jpg",
+    "sha256": "e433aa7b1f161b66aeefee9a60c509b4f4d6a4f6c35b056e679f10c547487f48"
+  },
+  "img/portfolio-4.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-4.jpg",
+    "sha256": "2718f87af1e54e57fef7e819bb9d1ae71c670e2277588b2568fc774ec16b40e2"
+  },
+  "img/portfolio-5.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-5.jpg",
+    "sha256": "6908b46330e38acd41f380bea4751adfedd4db3ea384b80e6db2a978adcdca16"
+  },
+  "img/portfolio-6.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-6.jpg",
+    "sha256": "ba64ec712832691d43f7addda43aee369574f469ca96b40bb275fc982b8274c7"
+  },
+  "img/portfolio-7.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/portfolio-7.jpg",
+    "sha256": "dc13b9895145bbb01c15d1e4e20a8d9282b3744847a49413931b83b0891e3944"
+  },
+  "img/about-1.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/about-1.jpg",
+    "sha256": "a62d8d95cb3e13de17a82e385e05f158a41e1cde64e5f81d4a8e0f40b09f52d7"
+  },
+  "img/class-1.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/class-1.jpg",
+    "sha256": "ba57be11c2ef36c63c483b50abed8ad4e954d802d043619e8292e7f238d57313"
+  },
+  "img/class-3.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/class-3.jpg",
+    "sha256": "df2d682df245aef067afd07915e66df2276221ba092ba4e6f0313d45db68330d"
+  },
+  "img/class-2.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/class-2.jpg",
+    "sha256": "060680b22058592e64ccca8cc7257797ff3831a13d1d39952e86e61c7c1b29a8"
+  },
+  "img/class-4.jpg": {
+    "source": "https://ecolealkarama.42web.io/img/class-4.jpg",
+    "sha256": "c6304195a70036b8dddfbf44f521874fb8f165b8e238d9dbadbc2687bfdb0590"
+  }
+}

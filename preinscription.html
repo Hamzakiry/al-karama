@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<title>Préinscription — École Al Karama</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="École Al Karama, Tiznit, contact, préinscription" name="keywords"/>
+<meta content="Préparez une demande de préinscription à l’école Al Karama, sans création de compte." name="description"/>
+<link href="logo.jpg" rel="icon"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Handlee&amp;family=Nunito&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet"/>
+<link href="lib/flaticon/font/flaticon.css" rel="stylesheet"/>
+<link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet"/>
+<link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
+        :root {
+            --primary: #1E3A8A;
+            --secondary: #F59E0B;
+        }
+        .bg-primary { background-color: var(--primary) !important; }
+        .text-primary { color: var(--primary) !important; }
+        .btn-primary { background-color: var(--primary); border-color: var(--primary); }
+        .btn-secondary { background-color: var(--secondary); border-color: var(--secondary); }
+    </style>
+<link href="css/improvements.css" rel="stylesheet"/></head>
+<body><a class="skip-link" href="#contenu">Aller au contenu</a>
+<!-- Barre de Navigation -->
+<div class="container-fluid bg-light position-relative shadow">
+<nav class="navbar navbar-expand-lg navbar-light bg-light py-3"><a class="navbar-brand" href="index.html"><img alt="" height="58" src="logo.jpg" width="58"/> <span>Al Karama</span></a><button aria-controls="navbarCollapse" aria-expanded="false" aria-label="Ouvrir le menu" class="navbar-toggler" data-target="#navbarCollapse" data-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarCollapse"><div class="navbar-nav ml-auto"><a class="nav-link" href="index.html">Accueil</a><a class="nav-link" href="about.html">L’école</a><a class="nav-link" href="class.html">Classes</a><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="gallery.html">Galerie</a><a class="nav-link" href="contact.html">Contact</a><a aria-current="page" class="nav-link active" href="preinscription.html">Préinscription</a></div></div></nav>
+</div>
+<!-- Bannère Contact -->
+<div class="container-fluid bg-primary mb-5" id="contenu">
+<div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 400px">
+<h3 class="display-3 font-weight-bold text-white">Préinscription</h3>
+<div class="d-inline-flex text-white">
+<p class="m-0"><a class="text-white" href="index.html">Accueil</a></p>
+<p class="m-0 px-2">/</p>
+<p class="m-0">Préinscription</p>
+</div>
+</div>
+</div>
+<!-- Formulaire de Contact -->
+<div class="container py-5"><div class="row"><div class="col-lg-4 mb-4"><h1>Une première demande, simplement</h1><p>Ce formulaire permet de préparer une prise de contact avec l’école. L’établissement doit ensuite examiner la demande et confirmer les démarches à effectuer.</p><ol class="admission-steps"><li>Renseigner les informations essentielles.</li><li>Vérifier le récapitulatif avant l’envoi.</li><li>Conserver la référence de réception.</li></ol><p class="form-notice">Démonstration locale : utilisez uniquement des informations fictives. Aucune admission ni prise de rendez-vous n’est confirmée par ce formulaire.</p></div><div class="col-lg-8"><section class="admission-panel"><h2>Demande de préinscription</h2><form action="mail/submit.php" data-school-form="registration" method="post"><fieldset><legend>Informations sur l’enfant</legend><div class="form-group"><label for="nomComplet">Nom complet de l’enfant</label><input autocomplete="off" class="form-control" id="nomComplet" maxlength="150" name="nomComplet" required=""/></div><div class="form-group"><label for="dateNaissance">Date de naissance</label><input class="form-control" id="dateNaissance" name="dateNaissance" required="" type="date"/></div><div class="form-group"><label for="niveau">Niveau demandé</label><select class="form-control" id="niveau" name="niveau" required=""><option value="">Choisir un niveau</option><option value="premiere-annee-prescolaire">Préscolaire — 1re année</option><option value="deuxieme-annee-prescolaire">Préscolaire — 2e année</option><option value="1aep">Primaire — 1re année</option><option value="2aep">Primaire — 2e année</option><option value="3aep">Primaire — 3e année</option><option value="4aep">Primaire — 4e année</option><option value="5aep">Primaire — 5e année</option><option value="6aep">Primaire — 6e année</option><option value="1college">Collège — 1re année</option><option value="2college">Collège — 2e année</option><option value="3college">Collège — 3e année</option><option value="1lycee">Lycée — 1re année</option><option value="2lycee">Lycée — 2e année</option></select></div></fieldset><fieldset><legend>Responsable de l’enfant</legend><div class="form-group"><label for="parentNom">Nom du responsable</label><input autocomplete="name" class="form-control" id="parentNom" maxlength="150" name="parentNom" required=""/></div><div class="form-group"><label for="parentTel">Téléphone</label><input autocomplete="tel" class="form-control" id="parentTel" maxlength="25" name="parentTel" pattern="[+0-9 ().\-]{8,25}" required="" type="tel"/><small>Exemple fictif : 0600000000</small></div></fieldset><button class="btn btn-primary py-3 px-4" data-review="" type="button">Vérifier ma demande</button><section aria-label="Récapitulatif" class="request-review" hidden=""><h3>Vérifiez les informations</h3><dl></dl><button class="btn btn-outline-primary" data-edit="" type="button">Modifier</button> <button class="btn btn-primary" type="submit">Confirmer l’enregistrement local</button></section><p aria-live="polite" class="form-status" role="status"></p><div class="request-receipt" hidden=""><button class="btn btn-outline-primary" data-receipt="" type="button">Télécharger le reçu</button></div><noscript>Activez JavaScript pour vérifier et transmettre cette demande locale.</noscript></form></section></div></div><section class="mt-5"><h2>Questions fréquentes</h2><details><summary>La demande confirme-t-elle l’inscription ?</summary><p>Non. Seul l’établissement peut confirmer l’admission et les modalités d’inscription.</p></details><details><summary>Dois-je joindre des documents ?</summary><p>Aucun document n’est demandé dans ce prototype. L’école précisera les pièces nécessaires lors du contact.</p></details><details><summary>Un courriel sera-t-il envoyé ?</summary><p>Non dans cette version locale. Un reçu téléchargeable permet de conserver la référence de la demande.</p></details></section></div>
+<!-- Carte Google Maps -->
+<!-- Pied de Page -->
+<div class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5">
+<div class="row pt-5">
+<!-- Colonne 1 - Logo et description -->
+<div class="col-lg-4 col-md-6 mb-5">
+<a class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0" href="index.html" style="font-size: 40px; line-height: 40px;">
+<img alt="Logo Al Karama" src="logo.jpg" style="height: 40px; margin-right: 10px;"/>
+<span class="text-white">AL KARAMA</span>
+</a>
+<p>
+                    École AL KARAMA à Tiznit, engagée dans l'éducation de qualité depuis 2022. 
+                    Nous accompagnons chaque enfant dans son épanouissement intellectuel et social.
+                </p>
+<div class="d-flex justify-content-start mt-4">
+<a aria-label="Facebook de l’école" class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" href="https://web.facebook.com/Rachidlbaz2022" rel="noopener noreferrer" style="width: 38px; height: 38px" target="_blank">
+<i class="fab fa-facebook-f"></i>
+</a>
+<a aria-label="Instagram de l’école" class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" href="https://www.instagram.com/ecolealkarama/" rel="noopener noreferrer" style="width: 38px; height: 38px" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+</div>
+</div>
+<!-- Colonne 2 - Nous contacter -->
+<div class="col-lg-4 col-md-6 mb-5">
+<h3 class="text-primary mb-4">Nous Contacter</h3>
+<div class="d-flex">
+<h4 class="fa fa-map-marker-alt text-primary"></h4>
+<div class="pl-3">
+<h5 class="text-white">Adresse</h5>
+<p>307 Route Boutini, Tiznit, Maroc</p>
+</div>
+</div>
+<div class="d-flex">
+<h4 class="fa fa-envelope text-primary"></h4>
+<div class="pl-3">
+<h5 class="text-white">Email</h5>
+<p>groupescolaire.alkarama@gmail.com</p>
+</div>
+</div>
+<div class="d-flex">
+<h4 class="fa fa-phone-alt text-primary"></h4>
+<div class="pl-3">
+<h5 class="text-white">Téléphone</h5>
+<p>080-8624785</p>
+</div>
+</div>
+<div class="d-flex mt-2">
+<h4 class="fa fa-globe text-primary"></h4>
+<div class="pl-3">
+<h5 class="text-white">Site Web</h5>
+<p><a class="text-white" href="http://www.ecolealkarama.com" rel="noopener noreferrer" target="_blank">www.ecolealkarama.com</a></p>
+</div>
+</div>
+</div>
+<!-- Colonne 3 - Horaires d'ouverture -->
+<div class="col-lg-4 col-md-6 mb-5">
+<h3 class="text-primary mb-4">Heures d'Ouverture</h3>
+<div class="d-flex flex-column text-white">
+<p>Lundi - Vendredi : 8h00 - 17h00</p>
+<p>Samedi : 8h00 - 12h00</p>
+<p>Dimanche : Fermé</p>
+</div>
+</div>
+</div>
+<!-- Copyright -->
+<div class="container-fluid pt-5" style="border-top: 1px solid rgba(23, 162, 184, 0.2);">
+<p class="m-0 text-center text-white">
+                © <script>document.write(new Date().getFullYear())</script> École AL KARAMA Tiznit. Tous droits réservés.
+            </p>
+</div>
+</div>
+<!-- Fin du Pied de Page -->
+<!-- Back to Top -->
+<a aria-label="Revenir en haut de la page" class="btn btn-primary p-3 back-to-top" href="#"><i class="fa fa-angle-double-up"></i></a>
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="lib/isotope/isotope.pkgd.min.js"></script>
+<script src="lib/lightbox/js/lightbox.min.js"></script>
+<script src="js/main.js"></script>
+<script defer="True" src="js/forms.js"></script></body>
+</html>

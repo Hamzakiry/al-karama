@@ -1,0 +1,7 @@
+# Private application data and local configuration
+*.sqlite
+*.sqlite-*
+*.jsonl
+.env
+admin.json
+credentials*.txt
